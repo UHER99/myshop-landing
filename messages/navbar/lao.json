@@ -2,6 +2,11 @@
   "brand": "MyShop",
   "home": "ໜ້າຫຼັກ",
   "aboutUs": "ກ່ຽວກັບ",
+  "products": "ສິນຄ້າ",
+  "login": "ເຂົ້າສູ່ລະບົບ",
+  "register": "ລົງທະບຽນ",
+  "profile": "ໂປຣໄຟລ໌",
+  "logout": "ອອກຈາກລະບົບ",
   "menu": "ເມນູ",
   "openMenu": "ເປີດເມນູ",
   "closeMenu": "ປິດເມນູ"

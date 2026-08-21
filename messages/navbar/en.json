@@ -2,6 +2,11 @@
   "brand": "MyShop",
   "home": "Home",
   "aboutUs": "About",
+  "products": "Products",
+  "login": "Login",
+  "register": "Register",
+  "profile": "Profile",
+  "logout": "Logout",
   "menu": "Menu",
   "openMenu": "Open menu",
   "closeMenu": "Close menu"
