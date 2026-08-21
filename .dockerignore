@@ -1,0 +1,52 @@
+# ── Dependencies & build cache ───────────────────────────────
+node_modules
+.pnp
+.pnp.js
+
+# ── Next.js output ───────────────────────────────────────────
+.next
+out
+
+# ── Environment & secrets ────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+
+# ── Payload uploaded media (managed at runtime) ──────────────
+/media
+
+# ── Version control ──────────────────────────────────────────
+.git
+.gitignore
+
+# ── Dev tooling & IDE ────────────────────────────────────────
+.vscode
+.idea
+*.tsbuildinfo
+
+# ── Testing ──────────────────────────────────────────────────
+coverage
+test-results
+playwright-report
+blob-report
+playwright/.cache
+tests
+
+# ── Docs & meta ──────────────────────────────────────────────
+README.md
+LICENSE
+*.md
+
+# ── Logs ─────────────────────────────────────────────────────
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── OS files ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Docker Compose (dev only) ────────────────────────────────
+docker-compose.yml
+docker-compose.*.yml
