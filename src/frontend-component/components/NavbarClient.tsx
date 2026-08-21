@@ -56,14 +56,9 @@ export default function NavbarClient({ user }: NavbarClientProps) {
             {user ? (
               <UserDropdown user={user} />
             ) : (
-              <div className="flex items-center gap-2">
-                <Button variant="ghost" size="sm" asChild>
-                  <Link href="/login">{t('login')}</Link>
-                </Button>
-                <Button size="sm" asChild>
-                  <Link href="/register">{t('register')}</Link>
-                </Button>
-              </div>
+              <Button size="sm" asChild>
+                <Link href="/login">{t('login')}</Link>
+              </Button>
             )}
           </div>
 

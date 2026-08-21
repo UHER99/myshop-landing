@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
 import { useTranslations } from 'next-intl'
-import { Menu, X, User as UserIcon, LogOut, LogIn, UserPlus } from 'lucide-react'
+import { Menu, X, User as UserIcon, LogOut, LogIn } from 'lucide-react'
 import { useCallback, useEffect, useId, useState } from 'react'
 import { createPortal } from 'react-dom'
 import LocaleSwitcher from '@/frontend-component/components/locale/LocaleSwitcher'
@@ -187,16 +187,10 @@ function MobileSidebarInner({
 
         {!user && (
           <div className="mt-6 flex flex-col gap-2 border-t border-border pt-4">
-            <Button variant="outline" className="w-full justify-start gap-2" asChild>
+            <Button className="w-full justify-start gap-2" asChild>
               <Link href="/login" onClick={onClose}>
                 <LogIn className="size-4" />
                 {t('login')}
-              </Link>
-            </Button>
-            <Button className="w-full justify-start gap-2" asChild>
-              <Link href="/register" onClick={onClose}>
-                <UserPlus className="size-4" />
-                {t('register')}
               </Link>
             </Button>
           </div>
